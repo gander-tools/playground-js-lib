@@ -60,7 +60,7 @@
         "@typescript/typescript6": "6.0.2",
         "@vitest/coverage-v8": "5.1.2",
         "@vitest/ui": "5.1.2",
-        "@vue/reactivity": "3.5.47",
+        "@vue/reactivity": "3.5.48",
         "git-cliff": "2.14.2",
         "lefthook": "2.3.3",
         "markdownlint-cli2": "0.25.0",
