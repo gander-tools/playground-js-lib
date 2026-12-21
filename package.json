@@ -63,7 +63,7 @@
         "@vue/reactivity": "3.5.47",
         "git-cliff": "2.14.2",
         "lefthook": "2.3.3",
-        "markdownlint-cli2": "0.24.2",
+        "markdownlint-cli2": "0.25.0",
         "pkgroll": "2.29.1",
         "publint": "0.3.25",
         "release-it": "21.3.0",
