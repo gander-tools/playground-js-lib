@@ -52,7 +52,7 @@
         "typecheck": "tsc --noEmit"
     },
     "devDependencies": {
-        "@biomejs/biome": "2.6.11",
+        "@biomejs/biome": "2.6.12",
         "@commitlint/cli": "21.3.0",
         "@commitlint/config-conventional": "21.3.0",
         "@release-it/bumper": "8.0.1",
